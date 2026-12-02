@@ -2,7 +2,7 @@
 
 Self-contained IP database library for Go.
 
-**See also: [go-domaindb](https://pkg.go.dev/pkg.termer.net/domaindb)**
+**See also: [domaindb](https://pkg.termer.net/domaindb)**
 
 Automatically downloads and caches various types of IP databases for local in-process querying without reaching out to external APIs.
 
