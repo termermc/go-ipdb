@@ -1,4 +1,4 @@
-module github.com/termermc/go-ipdb
+module pkg.termer.net/ipdb
 
 go 1.26.0
 

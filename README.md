@@ -1,8 +1,8 @@
-# go-ipdb
+# ipdb
 
 Self-contained IP database library for Go.
 
-**See also: [go-domaindb](https://github.com/termermc/go-domaindb)**
+**See also: [go-domaindb](https://pkg.go.dev/pkg.termer.net/domaindb)**
 
 Automatically downloads and caches various types of IP databases for local in-process querying without reaching out to external APIs.
 
@@ -30,7 +30,7 @@ This library is useful if:
 Add to your project by running:
 
 ```bash
-go get github.com/termermc/go-ipdb
+go get pkg.termer.net/ipdb
 ```
 
 ## Examples
