@@ -928,7 +928,7 @@ func (s *Ipdb) fetchSource(db *database, srcUrl *url.URL, fetch func() error) (R
 			s.logger.Warn("failed to download database source, retrying",
 				"service", "ipdb.Ipdb",
 				"database_name", db.name,
-				"source", source,
+				"data_source", source,
 				"attempt", attempt,
 				"retry_in", delay.String(),
 				"error", err,
@@ -940,7 +940,7 @@ func (s *Ipdb) fetchSource(db *database, srcUrl *url.URL, fetch func() error) (R
 			s.logger.Error("failed to download database source, failing the database update",
 				"service", "ipdb.Ipdb",
 				"database_name", db.name,
-				"source", source,
+				"data_source", source,
 				"attempt", attempt,
 				"error", err,
 			)
@@ -949,7 +949,7 @@ func (s *Ipdb) fetchSource(db *database, srcUrl *url.URL, fetch func() error) (R
 			s.logger.Error("failed to download database source, skipping it",
 				"service", "ipdb.Ipdb",
 				"database_name", db.name,
-				"source", source,
+				"data_source", source,
 				"attempt", attempt,
 				"error", err,
 			)
